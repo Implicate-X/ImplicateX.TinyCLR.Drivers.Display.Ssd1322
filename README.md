@@ -15,8 +15,14 @@ explicitly and call `Update()` to send a full frame:
 ```csharp
 var board = new Board();
 var display = board.Display;
+
 display.Clear();
-display.SetPixel(10, 10, true);
+display.SetVisible();
+display.SetBrightness( 0x80 );
+display.SetPixel( 127, 31, true );
+display.SetPixel( 127, 32, true );
+display.SetPixel( 128, 31, true );
+display.SetPixel( 128, 32, true );
 display.Update();
 ```
 

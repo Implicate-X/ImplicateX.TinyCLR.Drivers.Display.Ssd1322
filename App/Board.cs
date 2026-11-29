@@ -57,10 +57,10 @@ namespace ImplicateX.TinyCLR.Drivers.Display
 			Display.Clear();
 			Display.SetVisible();
 			Display.SetBrightness( 0x80 );
-			Display.SetPixel( 127, 31, true );
-			Display.SetPixel( 127, 32, true );
-			Display.SetPixel( 128, 31, true );
-			Display.SetPixel( 128, 32, true );
+			//Display.SetPixel( 127, 31, true );
+			//Display.SetPixel( 127, 32, true );
+			//Display.SetPixel( 128, 31, true );
+			//Display.SetPixel( 128, 32, true );
 			Display.Update();
 		}
 
